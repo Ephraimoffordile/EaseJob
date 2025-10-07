@@ -1,0 +1,35 @@
+/* Wrapper for each section (Email Update, Change Password, Job Categories, Notification) */
+.settings-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px; /* ✅ Rounded corners */
+  margin-bottom: 24px; /* ✅ Space between each section */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Buttons wrapper (Send / Cancel) */
+.settings-actions {
+  display: flex;
+  gap: 16px;   /* ✅ Space between Send and Cancel buttons */
+  margin-top: 24px; /* ✅ Space above buttons (between notification & buttons) */
+}
+
+/* Send button */
+.btn-send {
+  background-color: #0f9d58;  /* ✅ Green */
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Cancel button */
+.btn-cancel {
+  background-color: #d93025; /* ✅ Red */
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
